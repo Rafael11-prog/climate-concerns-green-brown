@@ -1,0 +1,8 @@
+,value
+R2_oos ols_shock (baseline) %,-0.275
+R2_oos ols_augmented %,-0.408
+R2_oos random_forest %,-0.276
+forest advantage over baseline (pp),-0.001
+gap closed by the augmented OLS (%),
+Clark-West p: augmented vs baseline,0.436
+Diebold-Mariano p: forest vs augmented,0.773

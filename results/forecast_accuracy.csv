@@ -1,0 +1,5 @@
+,R2_oos_%,RMSE_bps,direction_hit_%
+ols_controls,-0.199,148.166,51.92
+ols_shock,-0.275,148.222,51.728
+random_forest,-0.276,148.223,50.845
+mean,,148.019,

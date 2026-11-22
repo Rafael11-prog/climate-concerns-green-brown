@@ -1,0 +1,5 @@
+,versions,shock_adds_pp: min,median,max,% of versions > 0,baseline R2_oos %: min,baseline R2_oos %: max
+all 29 stocks,1.0,-0.077,-0.077,-0.077,0.0,-0.275,-0.275
+leave-one-out,29.0,-0.084,-0.077,-0.056,0.0,-0.354,-0.205
+leave-two-out,406.0,-0.098,-0.078,-0.043,0.0,-0.43,-0.126
+leave-one-sector-out,9.0,-0.115,-0.075,-0.056,0.0,-0.522,-0.21

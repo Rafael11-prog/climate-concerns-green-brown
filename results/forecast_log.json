@@ -1,0 +1,117 @@
+{
+  "parameters": {
+    "SEED": 42,
+    "FIRST_TEST_YEAR": 2015,
+    "INNER_VAL_YEARS": 2,
+    "RF_GRID": {
+      "max_depth": [
+        2,
+        4,
+        6
+      ],
+      "min_samples_leaf": [
+        50,
+        150,
+        300
+      ]
+    },
+    "RF_FIXED": {
+      "n_estimators": 200,
+      "max_features": 0.6,
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "NW_LAGS": 5,
+    "LARGE_SHOCK": 2.0
+  },
+  "runtime_main_forecasts_s": 17.3,
+  "rf_beats_ols": false,
+  "gap": {
+    "R2_oos ols_shock (baseline) %": -0.275,
+    "R2_oos ols_augmented %": -0.408,
+    "R2_oos random_forest %": -0.276,
+    "forest advantage over baseline (pp)": -0.001,
+    "gap closed by the augmented OLS (%)": NaN,
+    "Clark-West p: augmented vs baseline": 0.436,
+    "Diebold-Mariano p: forest vs augmented": 0.773
+  },
+  "runtime_universe_checks_s": 8.2,
+  "accuracy": {
+    "R2_oos_%": {
+      "ols_controls": -0.199,
+      "ols_shock": -0.275,
+      "random_forest": -0.276,
+      "mean": NaN
+    },
+    "RMSE_bps": {
+      "ols_controls": 148.166,
+      "ols_shock": 148.222,
+      "random_forest": 148.223,
+      "mean": 148.019
+    },
+    "direction_hit_%": {
+      "ols_controls": 51.92,
+      "ols_shock": 51.728,
+      "random_forest": 50.845,
+      "mean": NaN
+    }
+  },
+  "tests": {
+    "compares": {
+      "Clark-West: does the shock improve OLS?": "ols_shock vs ols_controls",
+      "Diebold-Mariano: does the forest beat the OLS baseline?": "random_forest vs ols_shock"
+    },
+    "t": {
+      "Clark-West: does the shock improve OLS?": -0.932,
+      "Diebold-Mariano: does the forest beat the OLS baseline?": -0.002
+    },
+    "p": {
+      "Clark-West: does the shock improve OLS?": 0.824,
+      "Diebold-Mariano: does the forest beat the OLS baseline?": 0.999
+    }
+  },
+  "universe_check": {
+    "versions": {
+      "all 29 stocks": 1.0,
+      "leave-one-out": 29.0,
+      "leave-two-out": 406.0,
+      "leave-one-sector-out": 9.0
+    },
+    "shock_adds_pp: min": {
+      "all 29 stocks": -0.077,
+      "leave-one-out": -0.084,
+      "leave-two-out": -0.098,
+      "leave-one-sector-out": -0.115
+    },
+    "median": {
+      "all 29 stocks": -0.077,
+      "leave-one-out": -0.077,
+      "leave-two-out": -0.078,
+      "leave-one-sector-out": -0.075
+    },
+    "max": {
+      "all 29 stocks": -0.077,
+      "leave-one-out": -0.056,
+      "leave-two-out": -0.043,
+      "leave-one-sector-out": -0.056
+    },
+    "% of versions > 0": {
+      "all 29 stocks": 0.0,
+      "leave-one-out": 0.0,
+      "leave-two-out": 0.0,
+      "leave-one-sector-out": 0.0
+    },
+    "baseline R2_oos %: min": {
+      "all 29 stocks": -0.275,
+      "leave-one-out": -0.354,
+      "leave-two-out": -0.43,
+      "leave-one-sector-out": -0.522
+    },
+    "baseline R2_oos %: max": {
+      "all 29 stocks": -0.275,
+      "leave-one-out": -0.205,
+      "leave-two-out": -0.126,
+      "leave-one-sector-out": -0.21
+    }
+  }
+}
