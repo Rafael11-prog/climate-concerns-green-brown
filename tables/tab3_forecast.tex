@@ -1,11 +1,19 @@
+% Suggested caption: Next-day forecasts of the European green-minus-brown spread, test years 2015-2025, every model
+% Suggested caption: re-estimated each year on all earlier days. R2_OOS is measured against the historical-mean
+% Suggested caption: forecast. In the first row, RMSE is that of the historical-mean forecast, and return and Sharpe
+% Suggested caption: are those of always holding the spread. In the other rows, return, Sharpe and turnover are
+% Suggested caption: those of holding the spread when the forecast is positive and the reverse when it is negative,
+% Suggested caption: before transaction costs. R2_OOS penalises the size of the errors, while the strategy uses only
+% Suggested caption: the sign of the forecast, so the Gaussian process return is an observation only.
 \begin{tabular}{lrrrrrr}
 \toprule
 Model & $R^2_{OOS}$ (\%) & RMSE (bps) & Hit (\%) & Return (\%, ann.) & Sharpe & Turnover (\%) \\
 \midrule
-Historical mean &  & 148.02 &  & 7.71 & 0.33 &  \\
+Historical mean / hold the spread &  & 148.02 &  & 7.71 & 0.33 &  \\
 OLS, controls & -0.199 & 148.17 & 51.92 & 17.34 & 0.74 & 48.16 \\
 OLS, controls + shock & -0.275 & 148.22 & 51.73 & 18.08 & 0.77 & 48.31 \\
 OLS, augmented & -0.408 &  &  &  &  &  \\
 Random forest & -0.276 & 148.22 & 50.84 & 14.01 & 0.60 & 43.01 \\
+Gaussian process & -4.526 & 151.33 & 52.38 & 22.15 & 0.94 & 48.08 \\
 \bottomrule
 \end{tabular}

@@ -1,0 +1,17 @@
+% Suggested caption: Next-day forecasts with the surprise of one principal component of the 30 MCCC topics (or of
+% Suggested caption: the first three) added to the controls; same design as Table 3. Gain: R2_OOS minus that of the
+% Suggested caption: controls-only model (-0.199%). CW p: one-sided Clark-West test against the controls-only model.
+% Suggested caption: With 16 forecast tests the Bonferroni threshold is 0.003. Robustness A (PCA fitted without the
+% Suggested caption: joint-zero days) and the expanding-window PCA are in results/ext_pca_forecast.csv.
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Main PCA (topic levels)} & \multicolumn{3}{c}{Composition PCA (topic shares)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Surprise & $R^2_{OOS}$ (\%) & Gain (pp) & CW $p$ & $R^2_{OOS}$ (\%) & Gain (pp) & CW $p$ \\
+\midrule
+PC1 & -0.268 & -0.070 & 0.971 & -0.193 & 0.005 & 0.365 \\
+PC2 & -0.220 & -0.022 & 0.666 & -0.253 & -0.054 & 0.936 \\
+PC3 & -0.111 & 0.087 & 0.055 & -0.235 & -0.037 & 0.666 \\
+PC1--3 & -0.210 & -0.011 & 0.204 & -0.290 & -0.091 & 0.845 \\
+\bottomrule
+\end{tabular}
