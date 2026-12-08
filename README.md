@@ -39,13 +39,15 @@ Every modelling choice is a named parameter in the first code cell of each noteb
 
 ## How to reproduce
 
-**Environment.** Python ≥ 3.10. The results were produced with Python 3.14.3, pandas 3.1.1, numpy 2.4.3, statsmodels 0.14.6, scikit-learn 1.9.1, scipy 1.17.1 and matplotlib 3.10.8.
+**Environment.** Python ≥ 3.10. `requirements.txt` pins the exact package versions that produced the results (pandas 3.1.1, numpy 2.4.3, statsmodels 0.14.6, scikit-learn 1.9.1, scipy 1.17.1, matplotlib 3.10.8). The pipeline was run on a laptop (Python 3.14.3) and in the course's Nuvolos workspace (Python 3.12.12): the tables are identical and the results agree to within 1e-6.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt jupyter
 ```
-**Computing resources.** Everything runs in the course's Nuvolos workspace; no resource beyond it is needed (no GPU, no paid data, no other cloud service). After the download, the five analysis notebooks take about 10 minutes in total, 9 of them for the Gaussian process in `04b_extensions`.
+**In Nuvolos.** The preinstalled pandas is too old for this code, so run `pip install -r requirements.txt` in the workspace first. pip will warn that the preinstalled `gpflow` and `nuvolos-odbc` expect other versions; neither is used by this project.
+
+**Computing resources.** Everything runs in the course's Nuvolos workspace; no resource beyond it is needed (no GPU, no paid data, no other cloud service). After the download, notebooks 02 → 05 take about 10 minutes on a laptop and about 22 minutes in Nuvolos (1 CU), most of it in `04b_extensions` (the Gaussian process).
 
 **Order.** Run each notebook top to bottom in a fresh kernel, from `code/`:
 
@@ -53,10 +55,12 @@ pip install -r requirements.txt jupyter
 |---|---|---|---|---|---|
 | 0 | `01_get_data` | **yes** | 1–3 min | — | `data/raw/` |
 | 1 | `02_clean` | no | < 10 s | `data/raw/` | `data/processed/` |
-| 2 | `03_model` | no | ≈ 30–60 s | `data/processed/` | `results/`, `data/processed/concern_shocks.csv` |
-| 3 | `04_forecast` | no | ≈ 40 s | `data/processed/` | `results/forecast_*`, `data/processed/forecast*` |
-| 4 | `04b_extensions` | no | ≈ 10 min (Gaussian process fits: 5 s to 2 min per test year) | `data/processed/`, `results/*_log.json` | `results/ext_*`, `data/processed/ext_*` |
-| 5 | `05_figures` | no | ≈ 10–50 s | `data/processed/`, `results/` | `figures/`, `tables/` |
+| 2 | `03_model` | no | ≈ 30 s | `data/processed/` | `results/`, `data/processed/concern_shocks.csv` |
+| 3 | `04_forecast` | no | ≈ 30 s | `data/processed/` | `results/forecast_*`, `data/processed/forecast*` |
+| 4 | `04b_extensions` | no | ≈ 9–10 min (Gaussian process fits: 5 s to 2½ min per test year) | `data/processed/`, `results/*_log.json` | `results/ext_*`, `data/processed/ext_*` |
+| 5 | `05_figures` | no | ≈ 10 s | `data/processed/`, `results/` | `figures/`, `tables/` |
+
+Notebooks 02 → 05 take about 10 minutes in total on a laptop and about 22 minutes in Nuvolos (1 CU), with `04b_extensions` taking most of the time in both.
 
 From the command line (the working directory is set to `code/` automatically):
 
