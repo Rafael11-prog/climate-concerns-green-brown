@@ -1,0 +1,271 @@
+variant,component,rank,topic,loading,theme,risk_type,group
+main,PC1,1,Government Programs,0.2158824852740756,Business impact,transition,transition
+main,PC1,2,Agreements/Actions,0.2149199951421982,Business impact,transition,transition
+main,PC1,3,UN/IPCC Reports,0.2065987486181684,Research,physical-transition,mixed
+main,PC1,4,Global Warming,0.20525619844287127,Research,physical-transition,mixed
+main,PC1,5,Carbon Tax,0.20207795435457632,Business impact,transition,transition
+main,PC1,6,Cities,0.1991378780833483,Societal debate,transition,transition
+main,PC1,7,Political Campaign,0.195189377027329,Societal debate,transition,transition
+main,PC1,8,Social Events,0.19294348563533908,Societal debate,transition,transition
+main,PC1,9,Renewable Energy,0.19073769390653508,Business impact,transition,transition
+main,PC1,10,Controversies,0.19021576547998592,Societal debate,transition,transition
+main,PC1,11,Climate Summits,0.189944722697379,Business impact,transition,transition
+main,PC1,12,Food Shortage/Poverty,0.18843006602019668,Environmental impact,physical,physical
+main,PC1,13,Carbon Credits Market,0.18620024932864648,Business impact,transition,transition
+main,PC1,14,Corporations/Investments,0.1860994148159255,Business impact,transition,transition
+main,PC1,15,Climate Legislation/Regulations,0.1857840104424283,Business impact,transition,transition
+main,PC1,16,Carbon Reduction Technologies,0.18426822582376642,Business impact,transition,transition
+main,PC1,17,Scientific Studies,0.17899089446365488,Research,physical-transition,mixed
+main,PC1,18,Water/Drought,0.17855554543674013,Environmental impact,physical,physical
+main,PC1,19,Tourism,0.17782208025326968,Environmental impact,physical,physical
+main,PC1,20,Extreme Temperatures,0.17782154149910132,Environmental impact,physical,physical
+main,PC1,21,Hurricanes/Floods,0.17763350559308352,Environmental impact,physical,physical
+main,PC1,22,Airline Industry,0.1747077821346004,Business impact,transition,transition
+main,PC1,23,Car Industry,0.1717740426258539,Business impact,transition,transition
+main,PC1,24,Agriculture Shifts,0.1701021922589142,Environmental impact,physical,physical
+main,PC1,25,Legal Actions,0.16660799811127863,Business impact,liability,transition
+main,PC1,26,Forests,0.16558760919569204,Environmental impact,physical,physical
+main,PC1,27,Marine Wildlife,0.15507478179070908,Environmental impact,physical,physical
+main,PC1,28,Ecosystems,0.1495397546665009,Environmental impact,physical,physical
+main,PC1,29,Glaciers/Ice Sheets,0.14815390260210293,Environmental impact,physical,physical
+main,PC1,30,Arctic Wildlife,0.11591279443176264,Environmental impact,physical,physical
+main,PC2,1,Extreme Temperatures,-0.30074261590015045,Environmental impact,physical,physical
+main,PC2,2,Glaciers/Ice Sheets,-0.2873906375686137,Environmental impact,physical,physical
+main,PC2,3,Ecosystems,-0.2764125074043385,Environmental impact,physical,physical
+main,PC2,4,Water/Drought,-0.2509469794928491,Environmental impact,physical,physical
+main,PC2,5,Carbon Credits Market,0.25090815760455476,Business impact,transition,transition
+main,PC2,6,Scientific Studies,-0.25031995001587476,Research,physical-transition,mixed
+main,PC2,7,Climate Legislation/Regulations,0.2495448926364194,Business impact,transition,transition
+main,PC2,8,Marine Wildlife,-0.2452422214096548,Environmental impact,physical,physical
+main,PC2,9,Carbon Tax,0.2123493392914156,Business impact,transition,transition
+main,PC2,10,Hurricanes/Floods,-0.19791427438062295,Environmental impact,physical,physical
+main,PC2,11,Agreements/Actions,0.19061328264639285,Business impact,transition,transition
+main,PC2,12,Corporations/Investments,0.19055355896495424,Business impact,transition,transition
+main,PC2,13,Tourism,-0.18211325202403017,Environmental impact,physical,physical
+main,PC2,14,Climate Summits,0.17866845643526655,Business impact,transition,transition
+main,PC2,15,Carbon Reduction Technologies,0.17745716445246856,Business impact,transition,transition
+main,PC2,16,Renewable Energy,0.17481353539137495,Business impact,transition,transition
+main,PC2,17,Political Campaign,0.16932556868926465,Societal debate,transition,transition
+main,PC2,18,Forests,-0.14496670082516258,Environmental impact,physical,physical
+main,PC2,19,Legal Actions,0.14340323592343457,Business impact,liability,transition
+main,PC2,20,Car Industry,0.14006469524615908,Business impact,transition,transition
+main,PC2,21,Global Warming,-0.12468642502386258,Research,physical-transition,mixed
+main,PC2,22,Arctic Wildlife,-0.12065510478248913,Environmental impact,physical,physical
+main,PC2,23,Government Programs,0.10868890247182737,Business impact,transition,transition
+main,PC2,24,Food Shortage/Poverty,-0.09271749282197567,Environmental impact,physical,physical
+main,PC2,25,UN/IPCC Reports,-0.08864310948442966,Research,physical-transition,mixed
+main,PC2,26,Cities,0.05971142835141358,Societal debate,transition,transition
+main,PC2,27,Agriculture Shifts,-0.04831709931725202,Environmental impact,physical,physical
+main,PC2,28,Controversies,0.026926176243314375,Societal debate,transition,transition
+main,PC2,29,Airline Industry,0.021829205524030715,Business impact,transition,transition
+main,PC2,30,Social Events,0.0127907163666499,Societal debate,transition,transition
+main,PC3,1,Arctic Wildlife,-0.4724745750845842,Environmental impact,physical,physical
+main,PC3,2,Controversies,0.2697552412618489,Societal debate,transition,transition
+main,PC3,3,Car Industry,-0.2545836311098059,Business impact,transition,transition
+main,PC3,4,UN/IPCC Reports,0.24885662425504373,Research,physical-transition,mixed
+main,PC3,5,Global Warming,0.2443157797801468,Research,physical-transition,mixed
+main,PC3,6,Agriculture Shifts,-0.23756841818198196,Environmental impact,physical,physical
+main,PC3,7,Airline Industry,-0.22347234865928017,Business impact,transition,transition
+main,PC3,8,Ecosystems,-0.22038761733192705,Environmental impact,physical,physical
+main,PC3,9,Climate Summits,0.2089304007103089,Business impact,transition,transition
+main,PC3,10,Hurricanes/Floods,0.20441174726625683,Environmental impact,physical,physical
+main,PC3,11,Tourism,-0.20299631296669624,Environmental impact,physical,physical
+main,PC3,12,Marine Wildlife,-0.19348837189304244,Environmental impact,physical,physical
+main,PC3,13,Food Shortage/Poverty,0.1850239183033746,Environmental impact,physical,physical
+main,PC3,14,Carbon Reduction Technologies,-0.1800686522095478,Business impact,transition,transition
+main,PC3,15,Extreme Temperatures,0.15078251850990446,Environmental impact,physical,physical
+main,PC3,16,Legal Actions,-0.14504266481726175,Business impact,liability,transition
+main,PC3,17,Political Campaign,0.14049807024448427,Societal debate,transition,transition
+main,PC3,18,Renewable Energy,-0.13695672427234803,Business impact,transition,transition
+main,PC3,19,Government Programs,0.13124908547966596,Business impact,transition,transition
+main,PC3,20,Scientific Studies,0.11639159295935639,Research,physical-transition,mixed
+main,PC3,21,Agreements/Actions,0.07665792404307809,Business impact,transition,transition
+main,PC3,22,Social Events,0.07306876075522567,Societal debate,transition,transition
+main,PC3,23,Cities,-0.05854481050035378,Societal debate,transition,transition
+main,PC3,24,Forests,-0.04247858874949219,Environmental impact,physical,physical
+main,PC3,25,Climate Legislation/Regulations,-0.03513240756311281,Business impact,transition,transition
+main,PC3,26,Carbon Credits Market,-0.02259583237007116,Business impact,transition,transition
+main,PC3,27,Water/Drought,-0.018942499530348832,Environmental impact,physical,physical
+main,PC3,28,Corporations/Investments,-0.015766860946345825,Business impact,transition,transition
+main,PC3,29,Carbon Tax,-0.005014830041929757,Business impact,transition,transition
+main,PC3,30,Glaciers/Ice Sheets,-0.003201944343871055,Environmental impact,physical,physical
+no_zero_days,PC1,1,Government Programs,0.22027478410485493,Business impact,transition,transition
+no_zero_days,PC1,2,Agreements/Actions,0.2191828325544275,Business impact,transition,transition
+no_zero_days,PC1,3,UN/IPCC Reports,0.21058729609830662,Research,physical-transition,mixed
+no_zero_days,PC1,4,Global Warming,0.20658758150708245,Research,physical-transition,mixed
+no_zero_days,PC1,5,Carbon Tax,0.2050541578218877,Business impact,transition,transition
+no_zero_days,PC1,6,Cities,0.2005578896208982,Societal debate,transition,transition
+no_zero_days,PC1,7,Political Campaign,0.19818262469366865,Societal debate,transition,transition
+no_zero_days,PC1,8,Social Events,0.19397054242744843,Societal debate,transition,transition
+no_zero_days,PC1,9,Climate Summits,0.19300850660138652,Business impact,transition,transition
+no_zero_days,PC1,10,Food Shortage/Poverty,0.19210604922157468,Environmental impact,physical,physical
+no_zero_days,PC1,11,Controversies,0.19089562811831157,Societal debate,transition,transition
+no_zero_days,PC1,12,Renewable Energy,0.18962396152196953,Business impact,transition,transition
+no_zero_days,PC1,13,Climate Legislation/Regulations,0.18710235326604854,Business impact,transition,transition
+no_zero_days,PC1,14,Carbon Credits Market,0.18691554796033663,Business impact,transition,transition
+no_zero_days,PC1,15,Corporations/Investments,0.18568443949155267,Business impact,transition,transition
+no_zero_days,PC1,16,Carbon Reduction Technologies,0.18211902695672633,Business impact,transition,transition
+no_zero_days,PC1,17,Hurricanes/Floods,0.17911308073673582,Environmental impact,physical,physical
+no_zero_days,PC1,18,Water/Drought,0.17711906652623868,Environmental impact,physical,physical
+no_zero_days,PC1,19,Tourism,0.17632874297518156,Environmental impact,physical,physical
+no_zero_days,PC1,20,Scientific Studies,0.17447664963894155,Research,physical-transition,mixed
+no_zero_days,PC1,21,Airline Industry,0.17431998071191898,Business impact,transition,transition
+no_zero_days,PC1,22,Extreme Temperatures,0.17424992066594266,Environmental impact,physical,physical
+no_zero_days,PC1,23,Agriculture Shifts,0.16820117331302553,Environmental impact,physical,physical
+no_zero_days,PC1,24,Car Industry,0.16796838894732433,Business impact,transition,transition
+no_zero_days,PC1,25,Forests,0.1641570020429714,Environmental impact,physical,physical
+no_zero_days,PC1,26,Legal Actions,0.16318017534741266,Business impact,liability,transition
+no_zero_days,PC1,27,Marine Wildlife,0.15350026346911919,Environmental impact,physical,physical
+no_zero_days,PC1,28,Ecosystems,0.14480355015131902,Environmental impact,physical,physical
+no_zero_days,PC1,29,Glaciers/Ice Sheets,0.14218819172558653,Environmental impact,physical,physical
+no_zero_days,PC1,30,Arctic Wildlife,0.11193496487438571,Environmental impact,physical,physical
+no_zero_days,PC2,1,Extreme Temperatures,-0.3080909847989191,Environmental impact,physical,physical
+no_zero_days,PC2,2,Glaciers/Ice Sheets,-0.2866744802462782,Environmental impact,physical,physical
+no_zero_days,PC2,3,Ecosystems,-0.27184355701713747,Environmental impact,physical,physical
+no_zero_days,PC2,4,Scientific Studies,-0.2594743904318753,Research,physical-transition,mixed
+no_zero_days,PC2,5,Water/Drought,-0.2520143614845672,Environmental impact,physical,physical
+no_zero_days,PC2,6,Carbon Credits Market,0.24932512616142527,Business impact,transition,transition
+no_zero_days,PC2,7,Climate Legislation/Regulations,0.2461009256794219,Business impact,transition,transition
+no_zero_days,PC2,8,Marine Wildlife,-0.23871680625301442,Environmental impact,physical,physical
+no_zero_days,PC2,9,Carbon Tax,0.2119295229409791,Business impact,transition,transition
+no_zero_days,PC2,10,Hurricanes/Floods,-0.19750045492372567,Environmental impact,physical,physical
+no_zero_days,PC2,11,Agreements/Actions,0.19169008264135964,Business impact,transition,transition
+no_zero_days,PC2,12,Corporations/Investments,0.19013724546491567,Business impact,transition,transition
+no_zero_days,PC2,13,Tourism,-0.1820797606149289,Environmental impact,physical,physical
+no_zero_days,PC2,14,Carbon Reduction Technologies,0.17957509159149457,Business impact,transition,transition
+no_zero_days,PC2,15,Renewable Energy,0.1780778654611081,Business impact,transition,transition
+no_zero_days,PC2,16,Climate Summits,0.17371190678587053,Business impact,transition,transition
+no_zero_days,PC2,17,Political Campaign,0.16576249653427347,Societal debate,transition,transition
+no_zero_days,PC2,18,Forests,-0.14476188929633296,Environmental impact,physical,physical
+no_zero_days,PC2,19,Legal Actions,0.14119774731625867,Business impact,liability,transition
+no_zero_days,PC2,20,Car Industry,0.1395053511321667,Business impact,transition,transition
+no_zero_days,PC2,21,Global Warming,-0.13286487995457064,Research,physical-transition,mixed
+no_zero_days,PC2,22,Arctic Wildlife,-0.11339197409091205,Environmental impact,physical,physical
+no_zero_days,PC2,23,Government Programs,0.10823692056927046,Business impact,transition,transition
+no_zero_days,PC2,24,Food Shortage/Poverty,-0.09415520904999919,Environmental impact,physical,physical
+no_zero_days,PC2,25,UN/IPCC Reports,-0.09304112411420852,Research,physical-transition,mixed
+no_zero_days,PC2,26,Cities,0.058177977604271194,Societal debate,transition,transition
+no_zero_days,PC2,27,Agriculture Shifts,-0.04918330451026864,Environmental impact,physical,physical
+no_zero_days,PC2,28,Controversies,0.021727712321577556,Societal debate,transition,transition
+no_zero_days,PC2,29,Airline Industry,0.019930074877119012,Business impact,transition,transition
+no_zero_days,PC2,30,Social Events,0.009376617155519571,Societal debate,transition,transition
+no_zero_days,PC3,1,Arctic Wildlife,-0.3850013595665388,Environmental impact,physical,physical
+no_zero_days,PC3,2,Controversies,0.3204459499119465,Societal debate,transition,transition
+no_zero_days,PC3,3,Agriculture Shifts,-0.2841321899719622,Environmental impact,physical,physical
+no_zero_days,PC3,4,Global Warming,0.2739804800966641,Research,physical-transition,mixed
+no_zero_days,PC3,5,Car Industry,-0.2543945415563371,Business impact,transition,transition
+no_zero_days,PC3,6,UN/IPCC Reports,0.25142182182101164,Research,physical-transition,mixed
+no_zero_days,PC3,7,Airline Industry,-0.2338155774060238,Business impact,transition,transition
+no_zero_days,PC3,8,Ecosystems,-0.22211944524691102,Environmental impact,physical,physical
+no_zero_days,PC3,9,Climate Summits,0.2198592826305828,Business impact,transition,transition
+no_zero_days,PC3,10,Tourism,-0.21878759716860358,Environmental impact,physical,physical
+no_zero_days,PC3,11,Carbon Reduction Technologies,-0.19571990212815715,Business impact,transition,transition
+no_zero_days,PC3,12,Marine Wildlife,-0.19425300490715844,Environmental impact,physical,physical
+no_zero_days,PC3,13,Hurricanes/Floods,0.1734906183918805,Environmental impact,physical,physical
+no_zero_days,PC3,14,Political Campaign,0.15490155548310652,Societal debate,transition,transition
+no_zero_days,PC3,15,Renewable Energy,-0.1439910227250358,Business impact,transition,transition
+no_zero_days,PC3,16,Extreme Temperatures,0.14225955044325586,Environmental impact,physical,physical
+no_zero_days,PC3,17,Food Shortage/Poverty,0.13389028195866487,Environmental impact,physical,physical
+no_zero_days,PC3,18,Government Programs,0.12594602063810775,Business impact,transition,transition
+no_zero_days,PC3,19,Scientific Studies,0.12559156500464583,Research,physical-transition,mixed
+no_zero_days,PC3,20,Legal Actions,-0.10389890072222244,Business impact,liability,transition
+no_zero_days,PC3,21,Social Events,0.08622116158338884,Societal debate,transition,transition
+no_zero_days,PC3,22,Forests,-0.08132890309313195,Environmental impact,physical,physical
+no_zero_days,PC3,23,Agreements/Actions,0.08019496370405688,Business impact,transition,transition
+no_zero_days,PC3,24,Cities,-0.07919494358978757,Societal debate,transition,transition
+no_zero_days,PC3,25,Water/Drought,-0.06218298708559518,Environmental impact,physical,physical
+no_zero_days,PC3,26,Carbon Credits Market,-0.03286897804187387,Business impact,transition,transition
+no_zero_days,PC3,27,Climate Legislation/Regulations,-0.02638175857037054,Business impact,transition,transition
+no_zero_days,PC3,28,Glaciers/Ice Sheets,0.025388610157262015,Environmental impact,physical,physical
+no_zero_days,PC3,29,Carbon Tax,-0.02239767188213425,Business impact,transition,transition
+no_zero_days,PC3,30,Corporations/Investments,-0.012092861889471698,Business impact,transition,transition
+composition,PC1,1,Extreme Temperatures,-0.2854517058016156,Environmental impact,physical,physical
+composition,PC1,2,Scientific Studies,-0.261151716156291,Research,physical-transition,mixed
+composition,PC1,3,Agreements/Actions,0.26096360227460796,Business impact,transition,transition
+composition,PC1,4,Carbon Tax,0.25782490551310744,Business impact,transition,transition
+composition,PC1,5,Carbon Credits Market,0.25652343503071706,Business impact,transition,transition
+composition,PC1,6,Glaciers/Ice Sheets,-0.24785362158207164,Environmental impact,physical,physical
+composition,PC1,7,Climate Legislation/Regulations,0.24761629269022928,Business impact,transition,transition
+composition,PC1,8,Ecosystems,-0.22095796366427736,Environmental impact,physical,physical
+composition,PC1,9,Corporations/Investments,0.21974525457386906,Business impact,transition,transition
+composition,PC1,10,Renewable Energy,0.21245014344820698,Business impact,transition,transition
+composition,PC1,11,Water/Drought,-0.20347191596435352,Environmental impact,physical,physical
+composition,PC1,12,Carbon Reduction Technologies,0.1955255018420319,Business impact,transition,transition
+composition,PC1,13,Climate Summits,0.19068029160284616,Business impact,transition,transition
+composition,PC1,14,Marine Wildlife,-0.18924577592641764,Environmental impact,physical,physical
+composition,PC1,15,Global Warming,-0.1878130641195735,Research,physical-transition,mixed
+composition,PC1,16,Tourism,-0.18621742689714343,Environmental impact,physical,physical
+composition,PC1,17,Government Programs,0.18214874988640098,Business impact,transition,transition
+composition,PC1,18,Political Campaign,0.16534245419258128,Societal debate,transition,transition
+composition,PC1,19,Hurricanes/Floods,-0.1513160959685479,Environmental impact,physical,physical
+composition,PC1,20,Legal Actions,0.13927145865102666,Business impact,liability,transition
+composition,PC1,21,Forests,-0.11454492039374335,Environmental impact,physical,physical
+composition,PC1,22,Car Industry,0.11244552196692029,Business impact,transition,transition
+composition,PC1,23,Agriculture Shifts,-0.10038937439720685,Environmental impact,physical,physical
+composition,PC1,24,Cities,0.07512156001863378,Societal debate,transition,transition
+composition,PC1,25,Arctic Wildlife,-0.0739567722742258,Environmental impact,physical,physical
+composition,PC1,26,Food Shortage/Poverty,-0.07391300059714465,Environmental impact,physical,physical
+composition,PC1,27,UN/IPCC Reports,-0.07076631365377309,Research,physical-transition,mixed
+composition,PC1,28,Social Events,-0.05052812564560109,Societal debate,transition,transition
+composition,PC1,29,Controversies,-0.019153585174015615,Societal debate,transition,transition
+composition,PC1,30,Airline Industry,-0.0060017729866885155,Business impact,transition,transition
+composition,PC2,1,UN/IPCC Reports,0.42217249718985184,Research,physical-transition,mixed
+composition,PC2,2,Controversies,0.37183965729445556,Societal debate,transition,transition
+composition,PC2,3,Global Warming,0.32065484356433127,Research,physical-transition,mixed
+composition,PC2,4,Climate Summits,0.2849873224890036,Business impact,transition,transition
+composition,PC2,5,Agriculture Shifts,-0.2762453472365168,Environmental impact,physical,physical
+composition,PC2,6,Airline Industry,-0.2569925296834873,Business impact,transition,transition
+composition,PC2,7,Tourism,-0.2527520256560712,Environmental impact,physical,physical
+composition,PC2,8,Car Industry,-0.2330306193865713,Business impact,transition,transition
+composition,PC2,9,Political Campaign,0.22377877904469992,Societal debate,transition,transition
+composition,PC2,10,Cities,-0.20437824495408155,Societal debate,transition,transition
+composition,PC2,11,Carbon Reduction Technologies,-0.18654535892524973,Business impact,transition,transition
+composition,PC2,12,Hurricanes/Floods,0.1643414393882124,Environmental impact,physical,physical
+composition,PC2,13,Food Shortage/Poverty,0.1386540746105677,Environmental impact,physical,physical
+composition,PC2,14,Government Programs,0.1134146461421792,Business impact,transition,transition
+composition,PC2,15,Agreements/Actions,0.10927441257210105,Business impact,transition,transition
+composition,PC2,16,Forests,-0.08195414112354947,Environmental impact,physical,physical
+composition,PC2,17,Water/Drought,-0.07666326144364949,Environmental impact,physical,physical
+composition,PC2,18,Renewable Energy,-0.07169003126799713,Business impact,transition,transition
+composition,PC2,19,Ecosystems,-0.07019687659971839,Environmental impact,physical,physical
+composition,PC2,20,Extreme Temperatures,0.060047599915657564,Environmental impact,physical,physical
+composition,PC2,21,Glaciers/Ice Sheets,-0.059826724487550956,Environmental impact,physical,physical
+composition,PC2,22,Arctic Wildlife,-0.05973201671507096,Environmental impact,physical,physical
+composition,PC2,23,Carbon Tax,-0.04688932499333183,Business impact,transition,transition
+composition,PC2,24,Carbon Credits Market,-0.04257609792803218,Business impact,transition,transition
+composition,PC2,25,Corporations/Investments,-0.033049704865475225,Business impact,transition,transition
+composition,PC2,26,Social Events,0.03132992891106165,Societal debate,transition,transition
+composition,PC2,27,Marine Wildlife,-0.029661824362285448,Environmental impact,physical,physical
+composition,PC2,28,Scientific Studies,0.02669326983609628,Research,physical-transition,mixed
+composition,PC2,29,Legal Actions,-0.011613865427309297,Business impact,liability,transition
+composition,PC2,30,Climate Legislation/Regulations,0.003916638276600716,Business impact,transition,transition
+composition,PC3,1,Social Events,-0.4698034265103812,Societal debate,transition,transition
+composition,PC3,2,Political Campaign,-0.39105513699471395,Societal debate,transition,transition
+composition,PC3,3,Scientific Studies,0.2938084776444616,Research,physical-transition,mixed
+composition,PC3,4,Carbon Reduction Technologies,0.27279640450849685,Business impact,transition,transition
+composition,PC3,5,Cities,-0.27157555778316006,Societal debate,transition,transition
+composition,PC3,6,Global Warming,0.2593341486836503,Research,physical-transition,mixed
+composition,PC3,7,Agreements/Actions,0.25321972204404836,Business impact,transition,transition
+composition,PC3,8,Tourism,-0.22410736106917425,Environmental impact,physical,physical
+composition,PC3,9,Carbon Credits Market,0.163659884905939,Business impact,transition,transition
+composition,PC3,10,Controversies,-0.1556965514059873,Societal debate,transition,transition
+composition,PC3,11,Agriculture Shifts,-0.15519848405486233,Environmental impact,physical,physical
+composition,PC3,12,Government Programs,-0.14122688079659018,Business impact,transition,transition
+composition,PC3,13,Food Shortage/Poverty,-0.13855065826738475,Environmental impact,physical,physical
+composition,PC3,14,Hurricanes/Floods,-0.13842862581010437,Environmental impact,physical,physical
+composition,PC3,15,Extreme Temperatures,0.1328275367116986,Environmental impact,physical,physical
+composition,PC3,16,Car Industry,0.12927394659614103,Business impact,transition,transition
+composition,PC3,17,Arctic Wildlife,-0.08888944406567142,Environmental impact,physical,physical
+composition,PC3,18,UN/IPCC Reports,0.08539534785543726,Research,physical-transition,mixed
+composition,PC3,19,Renewable Energy,0.08489498503900057,Business impact,transition,transition
+composition,PC3,20,Glaciers/Ice Sheets,0.07538474299282999,Environmental impact,physical,physical
+composition,PC3,21,Forests,0.07217888721249996,Environmental impact,physical,physical
+composition,PC3,22,Airline Industry,-0.06351907546484059,Business impact,transition,transition
+composition,PC3,23,Climate Summits,-0.05155512891250203,Business impact,transition,transition
+composition,PC3,24,Marine Wildlife,0.03474921052244141,Environmental impact,physical,physical
+composition,PC3,25,Legal Actions,0.02528570702864101,Business impact,liability,transition
+composition,PC3,26,Carbon Tax,0.01924859903545786,Business impact,transition,transition
+composition,PC3,27,Ecosystems,-0.012517622404488664,Environmental impact,physical,physical
+composition,PC3,28,Water/Drought,0.009658901217437298,Environmental impact,physical,physical
+composition,PC3,29,Climate Legislation/Regulations,-0.0063746823368618375,Business impact,transition,transition
+composition,PC3,30,Corporations/Investments,-0.0014591352200409964,Business impact,transition,transition

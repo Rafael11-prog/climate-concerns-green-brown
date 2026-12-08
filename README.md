@@ -20,8 +20,10 @@ climate-concerns-green-brown/
 │   ├── 03_model.ipynb        concern surprises, same-day regressions, diagnostics, robustness -> results/
 │   ├── 04_forecast.ipynb     next-day forecasts: OLS baseline, tuned random forest, Clark-West and
 │   │                         Diebold-Mariano tests, economic value, universe checks -> results/forecast_*
+│   ├── 04b_extensions.ipynb  extensions: PCA on the 30 MCCC topics (theme surprises, forecasts,
+│   │                         same-day check) -> results/ext_*
 │   ├── 05_figures.ipynb      every figure (figures/) and LaTeX table (tables/) of the paper
-│   └── helpers.py            shared paths and functions (portfolio construction, concern surprises)
+│   └── helpers.py            shared paths and functions (portfolios, concern surprises, forecast tests)
 ├── data/
 │   ├── raw/                  downloaded files (NOT in the repository, see "Data")
 │   └── processed/            cleaned panels, surprises, daily forecasts (NOT in the repository, rebuilt by 02-04)
@@ -50,12 +52,13 @@ pip install -r requirements.txt jupyter
 | 1 | `02_clean` | no | < 10 s | `data/raw/` | `data/processed/` |
 | 2 | `03_model` | no | ≈ 30–60 s | `data/processed/` | `results/`, `data/processed/concern_shocks.csv` |
 | 3 | `04_forecast` | no | ≈ 40 s | `data/processed/` | `results/forecast_*`, `data/processed/forecast*` |
-| 4 | `05_figures` | no | ≈ 10–50 s | `data/processed/`, `results/` | `figures/`, `tables/` |
+| 4 | `04b_extensions` | no | ≈ 10 s | `data/processed/`, `results/*_log.json` | `results/ext_*`, `data/processed/ext_*` |
+| 5 | `05_figures` | no | ≈ 10–50 s | `data/processed/`, `results/` | `figures/`, `tables/` |
 
 From the command line (the working directory is set to `code/` automatically):
 
 ```bash
-for nb in 02_clean 03_model 04_forecast 05_figures; do
+for nb in 02_clean 03_model 04_forecast 04b_extensions 05_figures; do
   jupyter nbconvert --to notebook --execute --inplace code/$nb.ipynb
 done
 ```
