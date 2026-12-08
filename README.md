@@ -52,7 +52,7 @@ pip install -r requirements.txt jupyter
 | 1 | `02_clean` | no | < 10 s | `data/raw/` | `data/processed/` |
 | 2 | `03_model` | no | ≈ 30–60 s | `data/processed/` | `results/`, `data/processed/concern_shocks.csv` |
 | 3 | `04_forecast` | no | ≈ 40 s | `data/processed/` | `results/forecast_*`, `data/processed/forecast*` |
-| 4 | `04b_extensions` | no | ≈ 10 s | `data/processed/`, `results/*_log.json` | `results/ext_*`, `data/processed/ext_*` |
+| 4 | `04b_extensions` | no | ≈ 10 min (Gaussian process fits: 5 s to 2 min per test year) | `data/processed/`, `results/*_log.json` | `results/ext_*`, `data/processed/ext_*` |
 | 5 | `05_figures` | no | ≈ 10–50 s | `data/processed/`, `results/` | `figures/`, `tables/` |
 
 From the command line (the working directory is set to `code/` automatically):

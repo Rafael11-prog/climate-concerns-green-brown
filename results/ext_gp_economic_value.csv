@@ -1,0 +1,6 @@
+,ann_return_%,ann_vol_%,sharpe,turnover_%,breakeven_cost_bps
+always hold the spread,7.71,23.48,0.33,,
+ols_controls,17.34,23.46,0.74,48.16,8.45
+ols_shock,18.08,23.46,0.77,48.31,9.07
+random_forest,14.01,23.47,0.6,43.01,6.19
+gaussian_process,22.15,23.45,0.94,48.08,12.68
