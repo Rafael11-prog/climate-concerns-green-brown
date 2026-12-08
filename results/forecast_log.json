@@ -24,7 +24,7 @@
     "NW_LAGS": 5,
     "LARGE_SHOCK": 2.0
   },
-  "runtime_main_forecasts_s": 17.3,
+  "runtime_main_forecasts_s": 14.3,
   "rf_beats_ols": false,
   "gap": {
     "R2_oos ols_shock (baseline) %": -0.275,
@@ -35,7 +35,66 @@
     "Clark-West p: augmented vs baseline": 0.436,
     "Diebold-Mariano p: forest vs augmented": 0.773
   },
-  "runtime_universe_checks_s": 8.2,
+  "gap_expanding_sd": {
+    "R2_oos_%": {
+      "full-sample sd (main, section 7)": -0.408,
+      "training-window sd": -0.406
+    },
+    "clark_west_t_vs_baseline": {
+      "full-sample sd (main, section 7)": 0.162,
+      "training-window sd": 0.096
+    },
+    "clark_west_p_vs_baseline": {
+      "full-sample sd (main, section 7)": 0.436,
+      "training-window sd": 0.462
+    },
+    "large_shock_test_days": {
+      "full-sample sd (main, section 7)": 130,
+      "training-window sd": 153
+    }
+  },
+  "gap_expanding_sd_by_year": {
+    "sd_train": {
+      "2015": 0.828,
+      "2016": 0.886,
+      "2017": 0.886,
+      "2018": 0.887,
+      "2019": 0.912,
+      "2020": 0.936,
+      "2021": 0.951,
+      "2022": 0.967,
+      "2023": 0.985,
+      "2024": 0.997,
+      "2025": 1.003
+    },
+    "large_days_full_sample_sd": {
+      "2015": 16,
+      "2016": 7,
+      "2017": 6,
+      "2018": 8,
+      "2019": 14,
+      "2020": 11,
+      "2021": 18,
+      "2022": 15,
+      "2023": 19,
+      "2024": 12,
+      "2025": 4
+    },
+    "large_days_training_sd": {
+      "2015": 19,
+      "2016": 9,
+      "2017": 8,
+      "2018": 12,
+      "2019": 21,
+      "2020": 11,
+      "2021": 20,
+      "2022": 16,
+      "2023": 20,
+      "2024": 13,
+      "2025": 4
+    }
+  },
+  "runtime_universe_checks_s": 7.1,
   "accuracy": {
     "R2_oos_%": {
       "ols_controls": -0.199,

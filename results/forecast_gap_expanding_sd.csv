@@ -1,0 +1,3 @@
+large-shock threshold,R2_oos_%,clark_west_t_vs_baseline,clark_west_p_vs_baseline,large_shock_test_days
+"full-sample sd (main, section 7)",-0.408,0.162,0.436,130
+training-window sd,-0.406,0.096,0.462,153

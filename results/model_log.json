@@ -67,7 +67,7 @@
     "shock_lag1_t": -0.23,
     "shock_lag1_p": 0.818
   },
-  "oos_r2_pct": {
+  "sameday_oos_r2_pct": {
     "Europe": {
       "linear_controls": 4.34,
       "linear_full": 4.21,
