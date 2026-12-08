@@ -1,5 +1,7 @@
 # Do U.S. climate change concerns move European green-minus-brown returns?
 
+**Paper:** [`paper/paper.pdf`](paper/paper.pdf) · **Video presentation:** *link to be added*
+
 Semester project, Advanced Data Analytics, HEC Lausanne (Autumn 2026). Author: Rafael Machado Cerqueira.
 
 ## Question and answer
@@ -43,6 +45,7 @@ Every modelling choice is a named parameter in the first code cell of each noteb
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt jupyter
 ```
+**Computing resources.** Everything runs in the course's Nuvolos workspace; no resource beyond it is needed (no GPU, no paid data, no other cloud service). After the download, the five analysis notebooks take about 10 minutes in total, 9 of them for the Gaussian process in `04b_extensions`.
 
 **Order.** Run each notebook top to bottom in a fresh kernel, from `code/`:
 
